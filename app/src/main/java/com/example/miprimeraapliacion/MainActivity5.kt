@@ -14,13 +14,7 @@ class MainActivity5 : AppCompatActivity() {
 
 
 
-        val opcionesSpinner2 = arrayOf(
-            "Iphone"
-            , "Samsung"
-            , "Xiaomi"
-            , "Huawei"
-            , "Nokia"
-        )
+
 
 
 

@@ -36,15 +36,23 @@ class MainActivity4 : AppCompatActivity() {
 
         spOperacionesMat.adapter = adaptador
 
+        val opcionesSpinner2 = arrayOf(
+            "Iphone"
+            , "Samsung"
+            , "Xiaomi"
+            , "Huawei"
+            , "Nokia"
+        )
+
         // lee el elemento seleccionado del spinner
         var str_op_selected = spOperacionesMat.selectedItem.toString()
 
         val toast = Toast.makeText(this, str_op_selected, Toast.LENGTH_SHORT)
         toast.show()
 
-        calcular.setOnClickListener{
-            val nuevaVentana = Intent(this, MainActivity5::class.java)
-        }
+        //calcular.setOnClickListener{
+        //    val nuevaVentana = Intent(this, MainActivity5::class.java)
+        //}
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
