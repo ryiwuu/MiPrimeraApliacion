@@ -6,6 +6,7 @@ import android.widget.Button
 import android.widget.EditText
 import android.widget.Spinner
 import android.widget.TextView
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -28,13 +29,17 @@ class MainActivity4 : AppCompatActivity() {
             "Sumar"
             , "Dividir"
             , "Multiplicar"
-            , "Hola Mundo"
-            , "Dividir"
         )
 
         val adaptador = ArrayAdapter(this, android.R.layout.simple_list_item_1, opcionesSpinner)
 
         spOperacionesMat.adapter = adaptador
+
+        // lee el elemento seleccionado del spinner
+        var str_op_selected = spOperacionesMat.selectedItem.toString()
+
+        val toast = Toast.makeText(this, str_op_selected, Toast.LENGTH_SHORT)
+        toast.show()
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
