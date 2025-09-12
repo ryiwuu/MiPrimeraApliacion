@@ -25,7 +25,7 @@ class MainActivity3 : AppCompatActivity() {
             var numeroUno : Int = edValorUno.text.toString().toIntOrNull() ?: 0
             var numeroDos: Int = edValorDos.text.toString().toIntOrNull() ?: 0
 
-            txResultado.text = OpMatematicas.dividirValores(numeroUno, numeroDos)
+            //txResultado.text = OpMatematicas.dividirValores(numeroUno, numeroDos)
 
         }
 

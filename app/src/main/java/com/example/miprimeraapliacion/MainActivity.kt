@@ -28,7 +28,7 @@ class MainActivity : AppCompatActivity() {
         btnLogin.setOnClickListener {
             if (edUsername.text.toString() == defUsername.toString() && edPassword.text.toString() == defPasswd.toString()){
 
-                val nuevaVentana = Intent(this, MainActivity2::class.java)
+                val nuevaVentana = Intent(this, MainActivity4::class.java)
                 nuevaVentana.putExtra("par_usern", edUsername.text.toString())
 
                 startActivity(nuevaVentana)

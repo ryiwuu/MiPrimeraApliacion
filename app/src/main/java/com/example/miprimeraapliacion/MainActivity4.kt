@@ -1,0 +1,45 @@
+package com.example.miprimeraapliacion
+
+import android.os.Bundle
+import android.widget.ArrayAdapter
+import android.widget.Button
+import android.widget.EditText
+import android.widget.Spinner
+import android.widget.TextView
+import androidx.activity.enableEdgeToEdge
+import androidx.appcompat.app.AppCompatActivity
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
+
+class MainActivity4 : AppCompatActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContentView(R.layout.activity_main4)
+
+        val numero1 : EditText = findViewById(R.id.ed_numero1)
+        val numero2 : EditText = findViewById(R.id.ed_numero2)
+        val resultado : TextView = findViewById(R.id.tx_resultado)
+        val spOperacionesMat : Spinner = findViewById(R.id.spOperaciones)
+        val calcular : Button = findViewById(R.id.btn_calcular)
+
+
+        val opcionesSpinner = arrayOf(
+            "Sumar"
+            , "Dividir"
+            , "Multiplicar"
+            , "Hola Mundo"
+            , "Dividir"
+        )
+
+        val adaptador = ArrayAdapter(this, android.R.layout.simple_list_item_1, opcionesSpinner)
+
+        spOperacionesMat.adapter = adaptador
+
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
+            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
+            insets
+        }
+    }
+}
