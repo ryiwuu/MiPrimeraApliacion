@@ -1,5 +1,6 @@
 package com.example.miprimeraapliacion
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.ArrayAdapter
 import android.widget.Button
@@ -40,6 +41,10 @@ class MainActivity4 : AppCompatActivity() {
 
         val toast = Toast.makeText(this, str_op_selected, Toast.LENGTH_SHORT)
         toast.show()
+
+        calcular.setOnClickListener{
+            val nuevaVentana = Intent(this, MainActivity5::class.java)
+        }
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
